@@ -1,0 +1,23 @@
+CONFIDENTIAL - INTERNAL USE ONLY
+
+Employee Onboarding Record
+---------------------------
+Employee Name: Ananya Sharma
+Employee ID: EMP-10234
+Email: ananya.sharma@examplecorp.com
+Phone: 9876543210
+Aadhaar Number: 2345 6789 1234
+PAN Number: ABCDE1234F
+
+Bank Details:
+Account No: 123456789012
+IFSC Code: HDFC0001234
+
+Payroll System Access:
+api_key: sk_test_FAKEDEMOKEY000000000000000000EXAMPLE
+password: Summer2024!
+
+Notes:
+This document contains proprietary salary structure information and must
+not be distributed outside the HR department. Do not distribute without
+written authorization.
